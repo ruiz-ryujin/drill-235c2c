@@ -1,0 +1,223 @@
+{
+  "schema": 1,
+  "sample": true,
+  "note": "ホームの「復習した方がいい分野」を見せるためのダミーの履歴です。端末で1問でも答えると、端末の記録に切り替わります。",
+  "answers": [
+    {
+      "qid": "sample-ch1-b1",
+      "field": "basics",
+      "verdict": "correct",
+      "at": "2026-12-01T18:00:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-b2",
+      "field": "basics",
+      "verdict": "correct",
+      "at": "2026-12-01T18:07:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-b3",
+      "field": "basics",
+      "verdict": "correct",
+      "at": "2026-12-01T18:14:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-b4",
+      "field": "basics",
+      "verdict": "correct",
+      "at": "2026-12-01T18:21:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-b5",
+      "field": "basics",
+      "verdict": "wrong",
+      "at": "2026-12-02T18:28:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-b1",
+      "field": "basics",
+      "verdict": "correct",
+      "at": "2026-12-02T18:35:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-b2",
+      "field": "basics",
+      "verdict": "correct",
+      "at": "2026-12-02T18:42:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-b3",
+      "field": "basics",
+      "verdict": "correct",
+      "at": "2026-12-02T18:49:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-c1",
+      "field": "words",
+      "verdict": "correct",
+      "at": "2026-12-02T18:00:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-c2",
+      "field": "words",
+      "verdict": "correct",
+      "at": "2026-12-02T18:07:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-c3",
+      "field": "words",
+      "verdict": "correct",
+      "at": "2026-12-02T18:14:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-c4",
+      "field": "words",
+      "verdict": "correct",
+      "at": "2026-12-02T18:21:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-c5",
+      "field": "words",
+      "verdict": "correct",
+      "at": "2026-12-03T18:28:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-e1",
+      "field": "compliance",
+      "verdict": "correct",
+      "at": "2026-12-03T18:00:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-e2",
+      "field": "compliance",
+      "verdict": "wrong",
+      "at": "2026-12-03T18:07:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-e3",
+      "field": "compliance",
+      "verdict": "correct",
+      "at": "2026-12-03T18:14:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-e4",
+      "field": "compliance",
+      "verdict": "correct",
+      "at": "2026-12-03T18:21:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-e5",
+      "field": "compliance",
+      "verdict": "partial",
+      "at": "2026-12-04T18:28:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-e1",
+      "field": "compliance",
+      "verdict": "wrong",
+      "at": "2026-12-04T18:35:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-e2",
+      "field": "compliance",
+      "verdict": "correct",
+      "at": "2026-12-04T18:42:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-e3",
+      "field": "compliance",
+      "verdict": "wrong",
+      "at": "2026-12-04T18:49:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-e4",
+      "field": "compliance",
+      "verdict": "correct",
+      "at": "2026-12-05T18:56:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-e5",
+      "field": "compliance",
+      "verdict": "correct",
+      "at": "2026-12-05T18:03:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-f1",
+      "field": "numbers",
+      "verdict": "wrong",
+      "at": "2026-12-04T18:00:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-f2",
+      "field": "numbers",
+      "verdict": "correct",
+      "at": "2026-12-04T18:07:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-f3",
+      "field": "numbers",
+      "verdict": "wrong",
+      "at": "2026-12-04T18:14:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-f4",
+      "field": "numbers",
+      "verdict": "wrong",
+      "at": "2026-12-04T18:21:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-f5",
+      "field": "numbers",
+      "verdict": "correct",
+      "at": "2026-12-05T18:28:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-f1",
+      "field": "numbers",
+      "verdict": "correct",
+      "at": "2026-12-05T18:35:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-f2",
+      "field": "numbers",
+      "verdict": "partial",
+      "at": "2026-12-05T18:42:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-f3",
+      "field": "numbers",
+      "verdict": "wrong",
+      "at": "2026-12-05T18:49:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-f4",
+      "field": "numbers",
+      "verdict": "correct",
+      "at": "2026-12-06T18:56:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-f5",
+      "field": "numbers",
+      "verdict": "wrong",
+      "at": "2026-12-06T18:03:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-a1",
+      "field": "philosophy",
+      "verdict": "correct",
+      "at": "2026-12-06T18:00:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-a2",
+      "field": "philosophy",
+      "verdict": "correct",
+      "at": "2026-12-06T18:07:00+09:00"
+    },
+    {
+      "qid": "sample-ch1-a3",
+      "field": "philosophy",
+      "verdict": "wrong",
+      "at": "2026-12-06T18:14:00+09:00"
+    }
+  ]
+}
